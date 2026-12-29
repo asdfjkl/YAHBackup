@@ -1,3 +1,7 @@
+
+This repository is archived. You can find the GUI version of yahb (as well as the commandline application) [**here**](https://github.com/asdfjkl/yahb).
+
+
 # YAHBackup
 
 **YAHBackup** is a small Windows GUI application that provides an easy-to-use graphical interface for [**yahb (Yet Another Hardlink-Based Backup)**](https://github.com/asdfjkl/yahb).
