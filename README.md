@@ -1,5 +1,5 @@
 
-This repository is archived. You can find the GUI version of yahb (as well as the commandline application) [**here**](https://github.com/asdfjkl/yahb).
+## This repository is archived. You can find the GUI version of yahb (as well as the commandline application) [**here**](https://github.com/asdfjkl/yahb).
 
 
 # YAHBackup
